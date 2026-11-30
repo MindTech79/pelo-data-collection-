@@ -276,7 +276,6 @@
             const oilVolume = parseFloat(document.getElementById('oilVolume').value) || 0;
             const contactPerson = document.getElementById('contactPerson').value.trim();
             const notes = document.getElementById('notes').value.trim();
-            const timestamp = new Date().toISOString();
             const entryId = 'PELO-' + Date.now();
 
             if (!ownerName || !area || oilVolume <= 0) {
